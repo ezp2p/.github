@@ -9,7 +9,7 @@
 The internet was always meant to be peer-to-peer, so we're create apps that let
 you stay connected without a man in the middle.
 
-[Website](https://www.ezp2p.org) · [Wiki](https://www.ezp2p.org/wiki/) · [Puddle Protocol](https://github.com/ezp2p/protocol)
+[Website](https://www.ezp2p.org) · [Wiki](https://www.ezp2p.org/wiki/) · [Puddle Protocol](https://www.ezp2p.org/wiki/protocol/)
 
 </div>
 
@@ -52,10 +52,9 @@ actively encourage pull requests if you have an issue.
 
 - **[Install Puddle](https://www.ezp2p.org/wiki/puddle/installation/)**: on a computer at home, or on a server with
   Docker (`ghcr.io/ezp2p/puddle`).
-- **[Run a Pond](https://www.ezp2p.org/wiki/pond/running-a-pond/)** for your community.
+- **[Run a Pond](https://www.ezp2p.org/wiki/pond/installation/)** for your community.
 
 ### Contributing
 
-Work happens on each repository's `dev` branch: open pull requests against `dev`. `master` takes changes only from `dev`
-(or a `hotpatch/*` branch for urgent fixes). Docs for every program live in the
-[website](https://github.com/ezp2p/website) repository, under `src/wiki/`.
+Everything is in [`ezp2p/puddle`](https://github.com/ezp2p/puddle): the programs, the protocol library and the website.
+Open issues there, and pull requests against its `dev` branch.
